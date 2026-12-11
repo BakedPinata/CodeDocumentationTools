@@ -3,6 +3,7 @@
   <ItemGroup>
     <!-- Read directly as well as through the shared library: the VBA project is itself a compound file. -->
     <PackageReference Include="OpenMcdf" />
+    <PackageReference Include="Serilog" />
   </ItemGroup>
 
   <ItemGroup>
